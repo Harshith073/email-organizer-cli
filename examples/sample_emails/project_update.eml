@@ -1,0 +1,34 @@
+From: alice.developer@techcorp.com
+To: sarah.manager@techcorp.com
+Subject: Project Alpha - Weekly Update
+Date: Thu, 7 Nov 2025 16:45:00 +0000
+Message-ID: <project001@techcorp.com>
+Content-Type: text/plain; charset="UTF-8"
+
+Hi Sarah,
+
+Here's the weekly update for Project Alpha:
+
+Completed This Week:
+- Implemented user authentication module
+- Fixed 15 bugs from the backlog
+- Updated API documentation
+
+In Progress:
+- Database migration (80% complete)
+- Payment gateway integration
+
+Blockers:
+- Waiting for API keys from third-party service
+
+Next Week's Plan:
+- Complete database migration
+- Begin testing phase
+- Code review with the team
+
+Let me know if you have any questions!
+
+Best,
+Alice
+Senior Developer
+TechCorp Inc.

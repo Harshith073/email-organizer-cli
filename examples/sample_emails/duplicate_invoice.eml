@@ -1,0 +1,22 @@
+From: billing@acmecompany.com
+To: john.doe@example.com
+Subject: Invoice #12345 - November 2025
+Date: Mon, 1 Nov 2025 09:30:00 +0000
+Message-ID: <invoice001duplicate@acmecompany.com>
+Content-Type: text/plain; charset="UTF-8"
+
+Dear John Doe,
+
+Please find attached your invoice for the month of November 2025.
+
+Invoice Number: #12345
+Amount Due: $1,250.00
+Due Date: November 15, 2025
+
+Payment can be made via bank transfer or credit card.
+
+Thank you for your business!
+
+Best regards,
+Billing Department
+ACME Company

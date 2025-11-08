@@ -1,0 +1,6 @@
+# Core dependencies
+extract-msg>=0.41.0  # For parsing .msg files
+python-dateutil>=2.8.2  # For date parsing
+
+# Optional but recommended
+chardet>=5.0.0  # For character encoding detection

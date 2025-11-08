@@ -1,0 +1,27 @@
+From: newsletter@devtools.com
+To: subscribers@list.devtools.com
+Subject: Welcome to DevTools Weekly Newsletter!
+Date: Fri, 8 Nov 2025 08:00:00 +0000
+Message-ID: <newsletter001@devtools.com>
+Content-Type: text/html; charset="UTF-8"
+
+<!DOCTYPE html>
+<html>
+<body>
+<h1>Welcome to DevTools Weekly!</h1>
+
+<p>Thank you for subscribing to our newsletter. You'll receive weekly updates about:</p>
+
+<ul>
+<li>Latest development tools and frameworks</li>
+<li>Programming tips and tricks</li>
+<li>Industry news and trends</li>
+<li>Exclusive tutorials and guides</li>
+</ul>
+
+<p>Stay tuned for awesome content!</p>
+
+<p>Best regards,<br>
+The DevTools Team</p>
+</body>
+</html>
